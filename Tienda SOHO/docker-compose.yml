@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  ventas-db:
+    image: mongo:latest
+    container_name: ventas-db
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./ventas_data:/data/db
+
+  articulos-db:
+    image: mongo:latest
+    container_name: articulos-db
+    ports:
+      - "27018:27017"
+    volumes:
+      - ./articulos_data:/data/db
+
+  compras-db:
+    image: mongo:latest
+    container_name: compras-db
+    ports:
+      - "27019:27017"
+    volumes:
+      - ./compras_data:/data/db
